@@ -9,14 +9,14 @@
 <body>
 <main>
 <h1>Arc privacy policy</h1>
-<p>Last updated: 23 December 2026</p>
+<p>Last updated: 24 December 2026</p>
 
 <h2>What Arc is</h2>
 <p>Arc is software you install and run yourself, on your own computer and your own home server. The people who
 make Arc run no server that receives your data.</p>
 
 <h2>What Arc accesses</h2>
-<p>Only what you connect. For Google, that is read-only access to:</p>
+<p>Only what you connect. For Google, Arc reads:</p>
 <ul>
 <li>Gmail (<code>gmail.readonly</code>) and Google Calendar (<code>calendar.readonly</code>)</li>
 <li>Google Drive, Docs, Sheets and Slides (<code>drive.readonly</code>, <code>documents.readonly</code>,
@@ -25,7 +25,13 @@ make Arc run no server that receives your data.</p>
 <li>Google Contacts (<code>contacts.readonly</code>) and Google Tasks (<code>tasks.readonly</code>)</li>
 <li>YouTube (<code>youtube.readonly</code>) and Google Meet meeting records (<code>meetings.space.readonly</code>)</li>
 </ul>
-<p>Arc cannot send mail, change or delete files, events, contacts or tasks, or post anything.</p>
+<p>In two of them Arc can also write:</p>
+<ul>
+<li>Gmail (<code>gmail.compose</code>): it prepares drafts, and sends a mail only when you ask for it.</li>
+<li>Google Calendar (<code>calendar.events</code>): it makes, changes or cancels an appointment only when you ask for it.
+You can leave this one unticked on Google's page; Arc then only reads your calendar.</li>
+</ul>
+<p>Arc cannot delete mail you received, change or delete files, contacts or tasks, or post anything.</p>
 
 <h2>Where your data goes</h2>
 <ul>
